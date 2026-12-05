@@ -1,0 +1,8 @@
+{
+  "name": "IGISORO - Rwandan Traditional Board Game",
+  "description": "Play the authentic Rwandan Igisoro (Kubuguza) 4-row strategy board game in 20 languages. Play against intelligent AI, local two-player, or international tournament mode with traditional carved wood aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
